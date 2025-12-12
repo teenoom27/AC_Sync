@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2972fba7-0755-437a-9030-0f4456538718")
+	(paper "A4")
+	(title_block
+		(title "AC_Sync")
+		(date "2025-12-12")
+		(rev "V1.0")
+		(company "Design : SORASIT")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
